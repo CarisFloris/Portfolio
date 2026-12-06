@@ -5,3 +5,5 @@ I am building my very own personal portfolio website from scratch using HTML, CS
 You can visit the live website at https://floriscaris.com to explore what I am working on and see how the layout and interactions come together.
 
 Everything on this site is my own original design and code, created by me for this project. Please respect my work: DO NOT COPY THIS CODE OR DESIGN FOR YOUR OWN USE.
+
+Thank you for checking out my work!
