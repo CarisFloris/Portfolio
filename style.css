@@ -1,0 +1,1067 @@
+body{
+    background-color: #E9E0D3;
+}
+
+.HalloUitleg{
+    position: absolute;
+    top: 90px;
+    left: 70px;
+}
+
+.HiFloris{
+    font-family: 'DM Sans', sans-serif;
+    font-size: 70px;
+    font-weight: 799;
+}
+
+.WelcomeFloris{
+    font-size: 70px;
+}
+
+.DeveloperAndMaker{
+    color: #AD522E;
+    font-family: 'DM Sans', sans-serif;
+    position: absolute;
+    top: 5px;
+}
+
+.DigitalPhysicalSolutions{
+    font-family: 'DM Sans', sans-serif;
+    color: #373D2E;
+    font-weight: 600;
+    font-size: 40px;
+    width: 400px;
+    position: absolute;
+    top: 120px;
+}
+
+.HalloUitlegInfo{
+    font-family: 'DM Sans', sans-serif;
+    color: #373D2E;
+    width: 450px;
+    position: absolute;
+    top: 270px;
+}
+
+.hero-visual {
+   position: absolute;
+   width: 455px;
+   height: 390px;
+   right: 200px;
+   top: 90px;
+   flex-shrink: 0;
+}
+  
+.hero-blob {
+   position: absolute;
+   inset: -14px;
+   width: calc(100% + 28px);
+   height: calc(100% + 28px);
+   z-index: 1;
+}
+  
+.hero-card {
+   position: absolute;
+   padding: 8.5px;
+   border-radius: 14px;
+   background-color: #F7F3EC;
+   box-shadow: 0 12px 26px rgba(0, 0, 0, 0.14);
+}
+  
+.hero-card__placeholder {
+   width: 100%;
+   height: 100%;
+   border-radius: 9px;
+   background-color: #DDD3C5;
+}
+  
+.hero-card--top {
+   top: 12px;
+   left: 114px;
+   width: 206px;
+   height: 156px;
+   transform: rotate(-7deg);
+   z-index: 3;
+}
+  
+.hero-card--left {
+   top: 96px;
+   left: 12px;
+   width: 177px;
+   height: 249px;
+   transform: rotate(-10deg);
+   z-index: 4;
+}
+  
+.hero-card--bottom {
+   right: 12px;
+   bottom: 16px;
+   width: 223px;
+   height: 172px;
+   transform: rotate(7deg);
+   z-index: 2;
+}
+  
+.hero-doodle {
+   position: absolute;
+   z-index: 5;
+   pointer-events: none;
+}
+  
+.hero-doodle--top-left {
+   top: 38px;
+   left: 29px;
+   width: 40px;
+}
+  
+.hero-doodle--bottom {
+   bottom: -25px;
+   left: 101px;
+   width: 63px;
+}
+  
+.hero-doodle--right {
+   top: 147px;
+   right: -21px;
+   width: 38px;
+}
+
+.corner-shape {
+   position: fixed;
+   top: 0;
+   right: 0;
+   width: 190px;
+   height: 175px;
+   z-index: 100;
+   pointer-events: none;
+   opacity: 0;
+}
+  
+.corner-shape svg {
+   width: 100%;
+   height: 100%;
+   display: block;
+}
+
+.AboutMe{
+   position: absolute;
+   top: 600px;
+   left: 70px;
+}
+
+.AboutMeSubtitle{
+   font-family: 'DM Sans', sans-serif;
+   font-size: 15px;
+   position: absolute;
+   font-weight: 600;
+   color: #AD522E;
+   top: 15px;
+   width: 100px;
+}
+
+.AboutMeTitle{
+   font-family: 'DM Sans', sans-serif;
+   font-size: 40px;
+   position: absolute;
+   font-weight: 700;
+   width: 200px;
+   top: 20px;
+   color: #373D2E;
+}
+
+.AboutMeDescription{
+   font-family: 'DM Sans', sans-serif;
+   font-size: 20px;
+   color: #373D2E;
+   width: 500px;
+   position: absolute;
+   left: 600px;
+   top: 180px;
+}
+
+.AboutMeDescription2{
+   font-size: 20px;
+   color: #373D2E;
+   position: absolute;
+   width: 500px;
+   left: 600px;
+   top: 320px;
+   font-family: 'DM Sans', sans-serif;
+}
+
+.AboutMeInfo{
+   position: absolute;
+   left: 680px;
+   top: 450px;
+   width: 500px;
+   height: 300px;
+}
+
+.AboutMeInfoAge{
+   font-family: 'DM Sans', sans-serif;
+   font-size: 60px;
+   font-weight: 700;
+   color: #AD522E;
+}
+
+.AboutMeInfoAgeInfo{
+   font-family: 'DM Sans', sans-serif;
+   font-size: 18px;
+   width: 400px;
+   position: absolute;
+   top: 55px;
+   left: 70px;
+   font-weight: 500;
+   color: #373D2E;
+}
+
+.AboutMeInfoDiplomas{
+   font-family: 'DM Sans', sans-serif;
+   font-size: 60px;
+   font-weight: 700;
+   position: absolute;
+   top: -40px;
+   color: #AD522E;
+}
+
+.AboutMeInfoDiplomasTwo{
+   font-family: 'DM Sans', sans-serif;
+   font-size: 60px;
+   font-weight: 700;
+   position: absolute;
+   top: 140px;
+   color: #AD522E;
+}
+
+.AboutMeInfoDiplomasInfo{
+   font-family: 'DM Sans', sans-serif;
+   font-size: 18px;
+   width: 400px;
+   position: absolute;
+   top: 195px;
+   left: 70px;
+   font-weight: 500;
+   color: #373D2E;
+}
+
+.AboutMeInfoCuriosity{
+   font-family: 'DM Sans', sans-serif;
+   font-size: 60px;
+   font-weight: 700;
+   position: absolute;
+   top: 50px;
+   color: #AD522E;
+}
+
+.AboutMeHROne{
+  position: absolute;
+  top: 135px;
+  left: 0px;
+  border: none;
+  height: 2px;
+  width: 500px;
+  background-color: #D8CBB4;
+}
+
+.AboutMeHRTwo{
+   position: absolute;
+   top: 235px;
+   left: 0px;
+   border: none;
+   height: 2px;
+   width: 500px;
+   background-color: #D8CBB4;
+}
+
+.AboutMeHRThree{
+   position: absolute;
+   top: 315px;
+   left: 0px;
+   border: none;
+   height: 2px;
+   width: 500px;
+   background-color: #D8CBB4;
+}
+
+.ProjectsIveBuild{
+   position: absolute;
+   top: 800px;
+   height: 620px;
+}
+
+.ProjectsSubtitle{
+   font-family: 'DM Sans', sans-serif;
+   font-size: 15px;
+   position: absolute;
+   font-weight: 600;
+   color: #AD522E;
+   top: 15px;
+   width: 150px;
+}
+
+.ProjectsTitle{
+   font-family: 'DM Sans', sans-serif;
+   font-size: 40px;
+   position: absolute;
+   font-weight: 700;
+   width: 400px;
+   top: 20px;
+   color: #373D2E;
+}
+
+.PriccyLiveWork{
+   border: none;
+   background-color: #AD522E;
+   color: white;
+   font-family: 'DM Sans', sans-serif; 
+   width: 150px;
+   width: 150px;
+   border-radius: 10px;
+   position: absolute;
+   top: 500px;
+   left: 600px; 
+   cursor: pointer;
+   height: 50px;
+   font-size: 15px;
+}
+
+.PriccySourceCode{
+   border: none;
+   background-color: rgba(0,0,0,0);
+   color: black;
+   font-family: 'DM Sans', sans-serif; 
+   width: 150px;
+   width: 150px;
+   border-radius: 10px;
+   position: absolute;
+   top: 500px;
+   left: 750px; 
+   font-weight: 700;
+   cursor: pointer;
+   height: 50px;
+   font-size: 15px;
+}
+
+.ProjectsAllWork{
+   border: none;
+   background-color: #AD522E;
+   color: white;
+   font-family: 'DM Sans', sans-serif; 
+   width: 80px;
+   border-radius: 50px;
+   position: absolute;
+   top: 80px;
+   left: 600px; 
+   cursor: pointer;
+   height: 35px;
+   font-size: 20px;
+}
+
+.ProjectsWebBackend{
+   border: none;
+   background-color: #e4d7bf;
+   color: black;
+   font-family: 'DM Sans', sans-serif; 
+   width: 180px;
+   border-radius: 50px;
+   position: absolute;
+   top: 80px;
+   left: 700px; 
+   cursor: pointer;
+   height: 35px;
+   font-size: 20px;
+}
+
+.ProjectsMobile{
+   border: none;
+   background-color: #e4d7bf;
+   color: black;
+   font-family: 'DM Sans', sans-serif; 
+   width: 100px;
+   border-radius: 50px;
+   position: absolute;
+   top: 80px;
+   left: 900px; 
+   cursor: pointer;
+   height: 35px;
+   font-size: 20px;
+}
+
+.ProjectsHardware{
+   border: none;
+   background-color: #e4d7bf;
+   color: black;
+   font-family: 'DM Sans', sans-serif; 
+   width: 100px;
+   border-radius: 50px;
+   position: absolute;
+   top: 80px;
+   left: 1020px; 
+   cursor: pointer;
+   height: 35px;
+   font-size: 20px;
+}
+
+.WerkTitle{
+   font-family: 'DM Sans', sans-serif;
+   position: absolute;
+   top: 120px;
+   left: 600px; 
+   color: #373D2E;
+   width: 500px;
+}
+
+.ProjectLanguage{
+   position: absolute;
+   top: 380px;
+   left: 600px; 
+   width: 500px;
+   height: 50px;
+}
+
+.PriccyReactNative{
+   border-color: #dccfaf;
+   width: 140px;
+   height: 40px;
+   border-style: solid;
+   border-width: 2px;
+   border-radius: 10px;
+}
+
+.PriccyReactNativeText{
+   position: absolute;
+   font-size: 15px;
+   font-family: 'DM Sans', sans-serif;
+   top: -2px;
+   left: 45px;
+}
+
+.PriccyPython{
+   border-color: #dccfaf;
+   width: 120px;
+   height: 40px;
+   border-style: solid;
+   border-width: 2px;
+   border-radius: 10px;
+   position: absolute;
+   top: 0;
+   left: 160px;
+}
+
+.PriccyPythonText{
+   position: absolute;
+   font-size: 15px;
+   font-family: 'DM Sans', sans-serif;
+   top: -4px;
+   left: 60px;
+   position: absolute;
+}
+
+.LetsTalkNavbar{
+   width: 120px;
+   height: 35px;
+   background-color: #AD522E;
+   border-radius: 10px;
+   left: 1100px;
+   z-index: 101;
+   top: 20px;
+   position: fixed;
+   cursor: pointer;
+}
+
+.LetsTalkNavbars{
+   width: 120px;
+   height: 35px;
+   background-color: #AD522E;
+   border-radius: 10px;
+   left: 1100px;
+   top: 20px;
+   position: fixed;
+   cursor: pointer;
+}
+
+.Navbar{
+   position: fixed;
+   z-index: 100;
+   width: 1500px;
+   position: fixed;
+   background-color: #e9e0d3;
+   left: 0;
+   top: 0;
+   height: 78px;
+}
+
+.letstalkNavbar{
+   font-family: 'DM Sans', sans-serif;
+   color: white;
+   font-size: 18px;
+   font-weight: 500;
+   position: fixed;
+   top: 8px;
+   left: 1110px;
+}
+
+.HomeNavbar{
+   font-family: 'DM Sans', sans-serif;
+   color: #AD522E;
+   font-weight: 600;
+   font-size: 18px;
+   position: fixed;
+   top: 9px;
+   left: 400px;
+   text-decoration: none;
+   top: 27px;
+}
+
+.ProjectsNavbar{
+   font-family: 'DM Sans', sans-serif;
+   color: #373D2E;
+   font-weight: 400;
+   font-size: 18px;
+   position: fixed;
+   top: 27px;
+   left: 480px;
+   text-decoration: none;
+}
+
+.AboutNavbar{
+   font-family: 'DM Sans', sans-serif;
+   color: #373D2E;
+   font-weight: 400;
+   font-size: 18px;
+   position: fixed;
+   top: 27px;
+   text-decoration: none;
+   left: 580px;
+}
+
+.SkillNavbar{
+   font-family: 'DM Sans', sans-serif;
+   color: #373D2E;
+   font-weight: 400;
+   font-size: 18px;
+   position: fixed;
+   top: 27px;
+   left: 660px;
+   text-decoration: none;
+}
+
+.ContactNavbar{
+   font-family: 'DM Sans', sans-serif;
+   color: #373D2E;
+   font-weight: 400;
+   font-size: 18px;
+   text-decoration: none;
+   position: fixed;
+   top: 27px;
+   left: 760px;
+}
+
+.FlorisCarisLogoNavbar{
+   width: 50px;
+   height: 50px;
+   position: fixed;
+   left: 100px;
+   top: 15px;
+}
+
+.NavbarHR{
+   border: none;
+   height: 0.5px;
+   width: 1400px;
+   top: 70px;
+   position: fixed;
+   left: 0;
+   background-color: rgb(198, 196, 196);  
+}
+
+.Projects{
+   position: absolute;
+   top: 200px;
+   left: 40px;
+   border-radius: 0;
+   border-radius: 20px;
+   width: 1200px;
+   height: 500px;
+}
+
+.Project1{
+   background-color: #e0d6c7;
+   width: 300px;
+   height: 450px;
+   position: absolute;
+   left: 250px;
+   border-radius: 15px;
+}
+
+.Project2{
+   background-color: #e0d6c7;
+   width: 300px;
+   height: 450px;
+   position: absolute;
+   right: 250px;
+   border-radius: 15px;
+}
+
+.Project1Icon{
+   background-color: #dfd1bb;
+   width: 250px;
+   height: 150px;
+   position: absolute;
+   left: 25px;
+   top: 25px;
+   border-radius: 15px;
+}
+
+.Project2Icon{
+   background-color: #dfd1bb;
+   width: 250px;
+   height: 150px;
+   position: absolute;
+   right: 25px;
+   top: 25px;
+   border-radius: 15px;
+}
+
+.DiscoverMore{
+   font-family: 'DM Sans', sans-serif;
+   text-decoration: none;
+   border: 0px;
+   background-color: #AD522E;
+   color: white;
+   width: 200px;
+   border-radius: 5px;
+   position: absolute;
+   font-size: 20px;
+   font-weight: 800;
+   height: 50px;
+   bottom: 30px;
+   left: 50px;
+   cursor: pointer;
+}
+
+.DiscoverMore2{
+   font-family: 'DM Sans', sans-serif;
+   text-decoration: none;
+   border: 0px;
+   background-color: #AD522E;
+   color: white;
+   width: 200px;
+   border-radius: 5px;
+   position: absolute;
+   font-size: 20px;
+   font-weight: 800;
+   height: 50px;
+   bottom: 30px;
+   right: 50px;
+   cursor: pointer;
+}
+
+.TextTemplateProject1{
+   font-family: 'DM Sans', sans-serif;
+   text-decoration: none;
+   border: 0px;
+   color: #373D2E;
+   width: 200px;
+   border-radius: 5px;
+   position: absolute;
+   height: 50px;
+   bottom: 150px;
+   left: 50px;
+}
+
+.TitleTemplateProject1{
+   font-family: 'DM Sans', sans-serif;
+   text-decoration: none;
+   border: 0px;
+   color: #373D2E;
+   width: 250px;
+   border-radius: 5px;
+   position: absolute;
+   height: 50px;
+   bottom: 195px;
+   right: 20px;
+}
+
+.TextTemplateProject2{
+   font-family: 'DM Sans', sans-serif;
+   text-decoration: none;
+   border: 0px;
+   color: #373D2E;
+   width: 200px;
+   border-radius: 5px;
+   position: absolute;
+   height: 50px;
+   bottom: 150px;
+   right: 50px;
+}
+
+.TitleTemplateProject2{
+   font-family: 'DM Sans', sans-serif;
+   text-decoration: none;
+   border: 0px;
+   color: #373D2E;
+   width: 200px;
+   border-radius: 5px;
+   position: absolute;
+   height: 50px;
+   bottom: 195px;
+   right: 20px;
+}
+
+.ContactMeContactPage{
+   background-color: #AD522E;
+   width: 750px;
+   position: absolute;
+   height: 400px;
+   top: 170px;
+   right: 270px;
+   border-radius: 20px;
+}
+
+.ContactTitleContactPage{
+   font-family: 'DM Sans', sans-serif;
+   color: black;
+   position: absolute;
+   top: -100px;
+   left: 280px;
+   font-size: 40px;
+}
+
+.EmailContactButton{
+   border: 0px;
+   font-family: 'DM Sans', sans-serif;
+   width: 140px;
+   position: absolute;
+   bottom: 100px;
+   left: 100px;
+   border-radius: 80px;
+   font-size: 30px;
+   height: 60px;
+   cursor: pointer;
+}
+
+.EmailContactButtonText{
+   font-family: 'DM Sans', sans-serif;
+   font-size: 20px;
+   top: -2px;
+   left: 70px;
+   position: absolute;
+   font-weight: 700;
+   color: #AD522E;
+}
+
+.DiscordContactButton{
+   border-style: solid;
+   border-color: white;
+   background-color: #AD522E;
+   font-family: 'DM Sans', sans-serif;
+   width: 140px;
+   position: absolute;
+   bottom: 100px;
+   left: 300px;
+   border-radius: 80px;
+   font-size: 30px;
+   height: 60px;
+   cursor: pointer;
+}
+
+.DiscordContactButtonText{
+   font-family: 'DM Sans', sans-serif;
+   font-size: 20px;
+   top: -4px;
+   left: 50px;
+   position: absolute;
+   font-weight: 700;
+   color: white;
+}
+
+.ContactGetInTouch{
+   font-family: 'DM Sans', sans-serif;
+   color: white;
+   font-weight: 400;
+   position: absolute;
+   top: 30px;
+   left: 50px;
+   font-size: 14px;
+}
+
+.Contact{
+   font-family: 'DM Sans', sans-serif;
+   color: white;
+   position: absolute;
+   top: 40px;
+   left: 50px;
+   font-size: 30px;
+}
+
+.FeelFreeToContact{
+   font-family: 'DM Sans', sans-serif;
+   color: white;
+   font-weight: 400;
+   position: absolute;
+   top: 130px;
+   left: 50px;
+   font-size: 16px;
+   width: 500px;
+}
+
+.SkillWhatIWorkWith{
+   color: #AD522E;
+   font-family: 'DM Sans', sans-serif;
+   font-size: 15px;
+   position: absolute;
+   top: 100px;
+   left: 50px;
+}
+
+.SkillTitle{
+   color: #373D2E;
+   font-family: 'DM Sans', sans-serif;
+   font-size: 40px;
+   position: absolute;
+   top: 110px;
+   left: 50px;
+}
+
+.SkillCodingTag{
+   width: 1150px;
+   position: absolute;
+   top: 220px;
+   left: 50px;
+   height: 400px;
+}
+
+.WebAndMobileText{
+   font-family: 'DM Sans', sans-serif;
+   position: absolute;
+   top: -20px;
+   left: 110px;
+   width: 200px;
+}
+
+.WebAndMobile{
+   height: 400px;
+   width: 300px;
+   position: absolute;
+   top: 0px;
+}
+
+hr{
+   height: 1.5px;
+   border-width: 0;
+   color: lightgray;
+   background-color: lightgray;
+}
+
+.WebAndMobileHR{
+   position: absolute;
+   top: 30px;
+   width: 300px;
+}
+
+.WebAndMobileNumber{
+   color: #AD522E;
+   font-family: 'DM Sans', sans-serif;
+   font-size: 40px;
+   position: absolute;
+   top: -55px;
+   left: 20px;
+}
+
+.WebAndMobileHtmlAndCss{
+   font-family: 'DM Sans', sans-serif;
+   font-weight: 600;
+   position: absolute;
+   top: 70px;
+   left: 180px;
+   width: 200px;
+}
+
+.WebAndMobileJavascript{
+   font-family: 'DM Sans', sans-serif;
+   font-weight: 600;
+   position: absolute;
+   top: 160px;
+   left: 180px;
+}
+
+.WebAndMobileReactNative{
+   font-family: 'DM Sans', sans-serif;
+   font-weight: 600;
+   position: absolute;
+   top: 240px;
+   left: 180px;
+   width: 200px;
+}
+
+.Software{
+   position: absolute;
+   left: 400px;
+}
+
+.DesignAndMaking{
+   position: absolute;
+   left: 800px;
+}
+
+.HtmlIcon{
+   width: 50px;
+   position: absolute;
+   top: 70px;
+   left: 30px;
+}
+
+.CssIcon{
+   width: 40px;
+   left: 50px;
+   position: absolute;
+   top: 100px;
+}
+
+.JavascriptIcon{
+   width: 50px;
+   left: 30px;
+   position: absolute;
+   top: 160px;
+}
+
+.ReactIcon{
+   width: 50px;
+   left: 30px;
+   position: absolute;
+   top: 240px;
+}
+
+.CrealityIcon{
+   width: 70px;
+   position: absolute;
+   top: 65px;
+   left: 30px;
+}
+
+.AboutMeInfo1{
+   position: absolute;
+   left: 580px;
+   top: 850px;
+   width: 600px;
+   height: 120px;
+}
+
+.AboutMeInfoSkill{
+   width: 300px;
+   height: 200px;
+   background-color: white;
+   border-color: #E2DBC9;
+   border-width: 5px;
+   border-radius: 20px;
+   position: absolute;
+   top: -30px;
+   background-color: #F9F5EA;
+   border-style: solid;
+}
+
+.AboutMeInfoSkill1{
+   width: 300px;
+   height: 200px;
+   background-color: white;
+   border-color: #E2DBC9;
+   border-width: 5px;
+   border-radius: 20px;
+   position: absolute;
+   top: -30px;
+   left: 340px;
+   background-color: #F9F5EA;
+   border-style: solid;
+}
+
+.SoftwareWebAndMobile{
+   font-family: 'DM Sans', sans-serif;
+   width: 300px;
+   font-size: 20px;
+   font-weight: 800;
+   position: absolute;
+   left: 30px;
+}
+
+.SoftwareInformation{
+   font-family: 'DM Sans', sans-serif;
+   width: 240px;
+   font-size: 18px;
+   top: 80px;
+   position: absolute;
+   left: 20px;
+}
+
+.language{
+   font-family: 'DM Sans', sans-serif;
+   color: #373D2E;
+   font-weight: 600;
+   position: absolute;
+   top: -80px;
+}
+
+.page-not-found-image{
+   height: 160px;
+   width: 160px;
+   position: absolute;
+   top: 280px;
+   left: 400px;
+}
+
+.PageNotFoundText{
+   font-family: 'DM Sans', sans-serif;
+   top: 180px;
+   position: absolute;
+   color: #373D2E;
+   right: 300px;
+}
+
+.PageNotFoundDescription{
+   font-family: 'DM Sans', sans-serif;
+   top: 260px;
+   position: absolute;
+   color: #373D2E;
+   right: 390px;
+   width: 200px;
+   font-size: 18px;
+}
+
+.PageNotFoundButton{
+   background-color: #AD522E;
+   width: 200px;
+   height: 50px;
+   top: 450px;
+   right: 390px;
+   border: 0px;
+   position: absolute;
+   font-size: 20px;
+   color: white;
+   font-family: 'DM Sans', sans-serif;
+   border-radius: 10px;
+   font-weight: 700;
+   cursor: pointer;
+   text-decoration: none;
+}
+
+.HomepageButton{
+   position: absolute;
+   top: -9px;
+   left: 40px;
+}
+
+.PriccyReactNativeIcon{
+   width: 35px;
+   height: 35px;
+   position: absolute;
+   left: 5px;
+   top: 4px;
+}
+
+.PriccyPythonIcon{
+   width: 30px;
+   height: 30px;
+   position: absolute;
+   left: 10px;
+   top: 6px;
+}

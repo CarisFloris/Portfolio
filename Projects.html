@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Floris Caris</title>
+  <link id="favicon" rel="icon" type="image/png" href="Afbeeldingen/FlorisCaris-Logo-Black.png">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,100..900&family=Syne:wght@400..800&display=swap" rel="stylesheet" />
+  <script>
+    const media = window.matchMedia('(prefers-color-scheme: dark)');
+    const favicon = document.getElementById('favicon');
+    function updateFavicon(isDark) {
+      if (favicon) {
+        favicon.href = isDark ? 'Images/FlorisCaris-Logo-White.png' : 'Images/FlorisCaris-Logo-Black.png';
+      }
+    }
+
+    updateFavicon(media.matches);
+    media.addEventListener('change', (e) => updateFavicon(e.matches));
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet"> 
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="Navbar">
+    <div class="NavbarBackground"></div>
+    <img src="Images/FlorisCaris-Logo-Black.png" href="FlorisCarisLogo" class="FlorisCarisLogoNavbar">
+    <div class="LetsTalkNavbar">
+      <hr class="NavbarHR">
+      <div><h3 class="letstalkNavbar">Let's Talk →</h3></div>
+      <a class="HomeNavbar" href="index.html">Home</a>
+      <a class="ProjectsNavbar" href="Projects.html">Projects</a>
+      <a class="AboutNavbar" href="About.html">About</a>
+      <a class="SkillNavbar" href="Skills.html">Skills</a>
+      <a class="ContactNavbar" href="Contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <div class="Projects">
+    <div class="language">*Some projects apear in a different language*</div>
+    <div class="Project1">
+      <div class="Project1Icon"></div>
+      <button class="DiscoverMore">Discover More</button>
+      <h1 class="TitleTemplateProject1">Medieval Leiden</h1>
+      <p class="TextTemplateProject1">This is the text of every project</p>
+    </div>
+    <div class="Project2">
+      <div class="Project2Icon"></div>
+      <button class="DiscoverMore2">Discover More</button>
+      <h1 class="TitleTemplateProject2">Project 2</h1>
+      <p class="TextTemplateProject2">This is the text of every project</p>
+    </div>
+  </div>
+</body>
+</html>
