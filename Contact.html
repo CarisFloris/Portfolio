@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Floris Caris</title>
+  <title>Contact — Floris Caris</title>
   <link id="favicon" rel="icon" type="image/png" href="Afbeeldingen/FlorisCaris-Logo-Black.png">
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,100..900&family=Syne:wght@400..800&display=swap" rel="stylesheet" />
   <script>
@@ -27,32 +27,47 @@
 <body>
 
   <nav class="Navbar">
-    <div class="NavbarBackground"></div>
-    <img src="Images/FlorisCaris-Logo-Black.png" href="FlorisCarisLogo" class="FlorisCarisLogoNavbar">
-    <div class="LetsTalkNavbar">
-      <hr class="NavbarHR">
-      <div><h3 class="letstalkNavbar">Let's Talk →</h3></div>
-      <a class="HomeNavbar" href="index.html">Home</a>
-      <a class="ProjectsNavbar" href="Projects.html">Projects</a>
-      <a class="AboutNavbar" href="About.html">About</a>
-      <a class="SkillNavbar" href="Skills.html">Skills</a>
-      <a class="ContactNavbar" href="Contact.html">Contact</a>
+    <div class="NavbarInner">
+      <a href="index.html" class="NavbarLogoLink">
+        <img src="Images/FlorisCaris-Logo-Black.png" alt="Floris Caris Logo" class="FlorisCarisLogoNavbar">
+      </a>
+
+      <div class="NavLinks">
+        <a class="HomeNavbar" href="index.html" data-translate="nav_home">Home</a>
+        <a class="ProjectsNavbar" href="Projects.html" data-translate="nav_projects">Projects</a>
+        <a class="AboutNavbar" href="About.html" data-translate="nav_about">About</a>
+        <a class="SkillNavbar" href="Skills.html" data-translate="nav_skills">Skills</a>
+        <a class="ContactNavbar" href="Diplomas.html" data-translate="nav_contact">Diplomas</a>
+        <a class="ContactNavbar ActiveNavLink" href="Contact.html" data-translate="nav_contact">Contact</a>
+      </div>
+
+      <div class="NavActions">
+        <button id="lang-toggle" type="button">NL | EN</button>
+        <a href="Contact.html" class="LetsTalkNavbar">
+          <span class="letstalkNavbar" data-translate="nav_lets_talk">Let's Talk →</span>
+        </a>
+      </div>
     </div>
+    <hr class="NavbarHR">
   </nav>
 
-  <div class="ContactMeContactPage">
+  <main class="PageContainer ContactPageMain">
     <h1 class="ContactTitleContactPage">Contact</h1>
-    <h3 class="ContactGetInTouch">Get in touch</h3>
-    <h3 class="Contact">Contact</h3>
-    <p class="FeelFreeToContact">If you have any questions or want to work with me, feel free to contact me via email or reach out on Discord</p>
-    <button class="EmailContactButton">
-      <p class="EmailContactButtonText">Email</p>
-    </button>
+    <div class="ContactMeContactPage">
+      <p class="ContactGetInTouch" data-translate="GetInToutch">Get in touch</p>
+      <h2 class="Contact">Contact</h2>
+      <p class="FeelFreeToContact" data-translate="Questions">If you have any questions or want to work with me, feel free to contact me via email or reach out on Discord</p>
+      <div class="ContactButtonsRow">
+        <button class="EmailContactButton" type="button">
+          <span class="EmailContactButtonText">Email</span>
+        </button>
+        <button class="DiscordContactButton" type="button">
+          <span class="DiscordContactButtonText">Discord</span>
+        </button>
+      </div>
+    </div>
+  </main>
 
-    <button class="DiscordContactButton">
-      <p class="DiscordContactButtonText">Discord</p>
-    </button>
-  </div>
-
+  <script src="Translation/translate.js"></script>
 </body>
 </html>
