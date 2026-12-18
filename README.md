@@ -2,7 +2,7 @@
 
 I am building my very own personal portfolio website from scratch using HTML, CSS, and JavaScript. This site showcases my projects, experiments, and ongoing work in web and software development as I continue learning and building real things.
 
-You can visit the live website at https://floriscaris.com to explore what I am working on and see how the layout and interactions come together.
+You can visit the live website at https://carisfloris.github.io/Portfolio/index.html to explore what I am working on and see how the layout and interactions come together.
 
 Everything on this site is my own original design and code, created by me for this project. Please respect my work: DO NOT COPY THIS CODE OR DESIGN FOR YOUR OWN USE.
 
